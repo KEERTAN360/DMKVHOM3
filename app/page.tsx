@@ -35,7 +35,6 @@ export const metadata: Metadata = {
 const ClientsCarousel = dynamic(() => import('@/components/clients-carousel').then(mod => mod.ClientsCarousel))
 const ProcessWheel = dynamic(() => import('@/components/process-wheel').then(mod => mod.ProcessWheel))
 const BlogCarousel = dynamic(() => import('@/components/blog-carousel').then(mod => mod.BlogCarousel))
-const VideoCarousel = dynamic(() => import('@/components/video-carousel').then(mod => mod.VideoCarousel))
 const CTASection = dynamic(() => import('@/components/cta-section').then(mod => mod.CTASection))
 
 import { preload } from 'react-dom'
@@ -138,8 +137,6 @@ export default function Home() {
         </section>
 
         <ProcessWheel />
-
-        <VideoCarousel />
 
         <BlogCarousel />
 

@@ -1,6 +1,8 @@
 import Image from 'next/image'
 
 const clients = [
+  { name: 'Panacea', logo: '/images/clients/panacea.png', type: 'image' },
+  { name: 'Impact', logo: '/images/clients/impact.png', type: 'image' },
   { name: 'Hadiyah', logo: '/images/clients/hg.png', type: 'image' },
   { name: 'Giftech Global', logo: '/images/clients/gg.png', type: 'image' },
   { name: 'Mayur Computers', logo: '/images/clients/mayurcomputers.png', type: 'image' },
